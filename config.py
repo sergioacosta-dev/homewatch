@@ -22,7 +22,5 @@ if _missing:
 
 NICKNAMES = {
     '192.168.12.1':   'Router',
-    '192.168.12.110': 'Kali Desktop',
     '192.168.12.143': 'Windows PC',
-    '192.168.12.153': 'Laptop',
 }
